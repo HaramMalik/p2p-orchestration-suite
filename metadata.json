@@ -1,0 +1,6 @@
+{
+  "name": "Emirates P2P FlightDeck",
+  "description": "Intelligent Position-to-Person Orchestration & Process Mining Suite for Emirates Airline",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
